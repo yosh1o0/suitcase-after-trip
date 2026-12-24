@@ -13,14 +13,19 @@ final line strings the whole trip into one breath — sat on, flown
 through three cities, abandoned unopened by the door — and ends on what
 the suitcase is still holding: the dirty socks and a grudge, which makes
 the resentment feel earned rather than stated.
+
+Revision 2 (after running it): 133 chars, within cap. The brief also
+names souvenirs it never asked to carry, which the line lacked; added
+a leaking snow globe as the concrete final grievance, keeping the
+dirty-socks-and-grudge rhythm in shorter form.
 """
 
 import os
 from pathlib import Path
 
 LINE = (
-    "You sat on me to close me, flew me to three cities, then left me "
-    "by the door for a week — I still have your dirty socks and a grudge."
+    "You sat on me to close me, made me carry a snow globe that leaked "
+    "on your socks, then left me by the door for a week. I have a grudge."
 )
 
 
